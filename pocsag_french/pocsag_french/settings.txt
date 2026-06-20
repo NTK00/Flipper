@@ -1,0 +1,21 @@
+# POCSAG French Settings
+# This file contains default settings for the POCSAG French application
+# You can add custom frequencies here
+
+# Format: Frequency: <frequency_in_hz>
+# Example: Frequency: 466025000
+
+# French POCSAG frequencies (already included in the app)
+# Frequency: 466025000
+# Frequency: 466050000
+# Frequency: 466075000
+# Frequency: 466175000
+# Frequency: 466206250
+# Frequency: 466231250
+
+# To add a custom frequency, uncomment and modify the line below:
+# Frequency: 466000000
+
+# Default preset for POCSAG (2FSK with 9.5KHz deviation)
+Preset: FM95
+Data: 02 0D 0B 06 08 32 07 04 14 00 13 02 12 04 11 83 10 67 15 24 18 18 19 16 1D 91 1C 00 1B 07 20 FB 22 10 21 56 00 00 C0 00 00 00 00 00 00 00
