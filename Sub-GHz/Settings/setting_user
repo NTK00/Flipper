@@ -38,6 +38,16 @@ Frequency: 434420000
 Frequency: 434775000
 Frequency: 438900000
 Frequency: 464000000
+#
+# POCSAG paging frequencies (466 MHz band) - outside the official CC1101 range (387-464 MHz)
+# but within the unofficial extended range (378-481 MHz). Requires a firmware with extended/unlocked
+# frequency range (e.g. RogueMaster, Xtreme, Momentum) - stock/Unleashed will reject these.
+Frequency: 466025000
+Frequency: 466050000
+Frequency: 466075000
+Frequency: 466175000
+Frequency: 466206250
+Frequency: 466231250
 Frequency: 779000000
 Frequency: 868350000
 Frequency: 906400000

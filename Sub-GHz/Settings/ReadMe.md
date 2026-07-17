@@ -23,6 +23,18 @@ You'll need to edit some code and recompile if you want to break outside of the 
 
 -----
 
+# POCSAG paging frequencies (466 MHz)
+
+`setting_user` now includes the 466 MHz POCSAG paging channels (466.025 / 466.050 / 466.075 / 466.175 / 466.20625 / 466.23125 MHz) in the `Frequency:` list so they show up in "Read", "Read Raw" and "Frequency Analyzer".
+
+These sit just outside the official CC1101 band (387-464 MHz) but inside the unofficial extended range (378-481 MHz), so you need a firmware build with extended/unlocked frequencies (RogueMaster, Xtreme, Momentum, etc.) - stock and Unleashed firmware will refuse to tune to them.
+
+The Flipper Zero's built-in Sub-GHz app does not decode POCSAG on its own; you need the community **POCSAG Pager** plugin by xMasterX & Shmuma, which supports POCSAG512/1200/2400: https://github.com/xMasterX/flipper-pager
+
+**Note on 173.5125 MHz:** this frequency (used in France for the CODIS/sapeurs-pompiers paging network) cannot be received with a Flipper Zero's internal CC1101 radio under any firmware or app - it falls well below the CC1101's lowest tunable band (300 MHz), which is a hardware limitation, not a software one. Receiving it requires an external SDR (e.g. RTL-SDR) paired with POCSAG decoding software such as `multimon-ng` or `PDW`.
+
+-----
+
 I've had so many asking for me to add this.<br>
 ![Flipper_Blush](https://user-images.githubusercontent.com/57457139/183561666-4424a3cc-679b-4016-a368-24f7e7ad0a88.jpg) ![Flipper_Love](https://user-images.githubusercontent.com/57457139/183561692-381d37bd-264f-4c88-8877-e58d60d9be6e.jpg)
 
